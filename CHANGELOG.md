@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.1a14](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/tree/0.6.1a14) (2026-12-15)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/compare/0.6.1a13...0.6.1a14)
+
+**Merged pull requests:**
+
+- Update dependency node to v26 [\#63](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/pull/63) ([renovate[bot]](https://github.com/apps/renovate))
+
 ## [0.6.1a13](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/tree/0.6.1a13) (2026-12-15)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/compare/0.6.1a12...0.6.1a13)
@@ -191,6 +199,44 @@
 **Merged pull requests:**
 
 - chore: Configure Renovate [\#9](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/pull/9) ([renovate[bot]](https://github.com/apps/renovate))
+
+## [0.2.2](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/tree/0.2.2) (2025-06-08)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/compare/0.2.2a1...0.2.2)
+
+**Merged pull requests:**
+
+- Release 0.2.2a1 [\#8](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/pull/8) ([github-actions[bot]](https://github.com/apps/github-actions))
+
+## [0.2.2a1](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/tree/0.2.2a1) (2025-06-08)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/compare/0.2.1...0.2.2a1)
+
+**Merged pull requests:**
+
+- fix: compatibility with ovos-plugin-manager 1.X.X [\#7](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/pull/7) ([JarbasAl](https://github.com/JarbasAl))
+
+## [0.2.1](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/tree/0.2.1) (2024-09-10)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/compare/0.2.1a1...0.2.1)
+
+**Merged pull requests:**
+
+- Release 0.2.1a1 [\#6](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/pull/6) ([github-actions[bot]](https://github.com/apps/github-actions))
+
+## [0.2.1a1](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/tree/0.2.1a1) (2024-09-10)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/compare/affd8d609fdb2cfc284744faa55d6cea8b7d5532...0.2.1a1)
+
+**Implemented enhancements:**
+
+- Add engine option and missing voices [\#3](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/pull/3) ([goldyfruit](https://github.com/goldyfruit))
+- feat/plugin\_configs [\#1](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/pull/1) ([NeonJarbas](https://github.com/NeonJarbas))
+
+**Merged pull requests:**
+
+- Update release\_workflow.yml [\#5](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/pull/5) ([JarbasAl](https://github.com/JarbasAl))
+- Update version.py [\#4](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/pull/4) ([JarbasAl](https://github.com/JarbasAl))
 
 
 
