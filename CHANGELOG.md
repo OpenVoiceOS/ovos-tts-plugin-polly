@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.1a13](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/tree/0.6.1a13) (2026-12-15)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/compare/0.6.1a12...0.6.1a13)
+
+**Merged pull requests:**
+
+- Update dependency @smithy/node-http-handler to v4.14.2 [\#61](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/pull/61) ([renovate[bot]](https://github.com/apps/renovate))
+
 ## [0.6.1a12](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/tree/0.6.1a12) (2026-10-27)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/compare/0.6.1a11...0.6.1a12)
