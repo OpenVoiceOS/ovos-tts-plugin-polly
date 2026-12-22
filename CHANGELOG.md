@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.2a1](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/tree/0.6.2a1) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/compare/0.6.1a15...0.6.2a1)
+
+**Merged pull requests:**
+
+- fix: accept ovos-plugin-manager 3 [\#69](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/pull/69) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.6.1a15](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/tree/0.6.1a15) (2026-12-15)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-tts-plugin-polly/compare/0.6.1a14...0.6.1a15)
