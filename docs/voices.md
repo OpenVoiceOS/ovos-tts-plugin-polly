@@ -41,6 +41,8 @@ Then it takes the first of these that applies:
 
 A request with no language has no step 4. Its voice must be in the catalog of the engine. Voice names ignore letter case.
 
+When the answer has no voice, the request fails with `ValueError`. Then set another `engine` or another `region`.
+
 Use `voices` to set one voice for each language. Write each tag in the form `fr-CA`.
 
 ```json
@@ -70,9 +72,9 @@ for voice in tts.describe_voices("pt-PT")["Voices"]:
 
 ## Voice presets
 
-The plugin registers the voice presets below, so that a tool can offer them. A preset names a voice and a language. It does not name an engine. When a preset voice is not in the answer of AWS, the plugin selects another voice.
+The plugin registers the voice presets below, so that a tool can offer them. A preset names a voice and a language. It does not name an engine. When a preset sets the `voice` key and that voice is not in the answer of AWS, the plugin selects another voice of the answer.
 
-The table puts first the languages that have an OVOS language leader. "no preset" does not mean that the plugin rejects the language.
+The table puts first the languages that have an OVOS language leader. The `LanguageCode` list of the AWS SDK does not contain `es-CO`, `kab`, `bn-IN` or `mwr`. OVOS does not load the plugin when the configured language is one of these. A language with no row in this table can work. The command in [language selection](#language-selection) prints all the accepted languages.
 
 | Language | Preset voices |
 |----------|---------------|

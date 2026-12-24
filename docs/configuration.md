@@ -62,7 +62,12 @@ The base classes of `ovos-plugin-manager` read these keys.
 |-----|--------|
 | `enable_cache` | Default `true`. Set `false` to synthesize each sentence again. |
 | `persist_cache` | Default `false`. Set `true` to keep audio for the next start. |
+| `persist_thresh` | Default `1`. With `persist_cache`, the number of uses of a sentence before the persistent cache keeps it. `ovos-plugin-manager` counts a use of cached audio from version `3.2.2a1`. |
+| `min_free_percent` | Default `75`. The OVOS audio service deletes the oldest temporary audio when the free disk space is under this percentage and also under 50 MB. |
+| `sentence_tokenize` | Default off. Set `true` so that OVOS speech synthesizes each sentence of a text separately. Streaming playback does not use it. |
 | `play_args` | Command of the [streaming player](streaming.md#players). |
+| `pulse_duck` | Default `false`. Set `true` so that streaming playback does not send the duck and unduck messages. |
+| `log_timestamps` | Default `false`. Set `true` to write timing data to the debug log. |
 
 ## Credentials
 
