@@ -62,7 +62,7 @@ marks = tts.get_speech_marks("Hello world", lang="en-US", mark_types=["word"])
 ```
 
 - The valid mark types are `sentence`, `word`, `viseme` and `ssml`.
-- Only the `standard` and `neural` engines support speech marks.
+- `get_speech_marks` accepts only the `standard` and `neural` engines. Another engine raises `ValueError`.
 - The call is a separate request to AWS.
 - OVOS does not use these marks for mouth movement.
 
